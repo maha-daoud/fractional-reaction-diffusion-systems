@@ -142,10 +142,6 @@ For a preliminary spatial convergence study, run
 convergence_test
 ```
 
-The study estimates rates from the prescribed target mesh sizes; it is not a certified convergence estimate. Temporal, nonlinear, quadrature and polygonal-geometry errors can affect the observed rates.
-
-The reformulated assembly and fixed-point algorithm have been independently checked using a Python transcription on coarse meshes. See `VALIDATION.md` for the limited checks performed. 
-
 ## Output
 
 The solver stores the mesh, nodal approximations, output times and discrete infinity-norm history. By default, the `results/` directory contains:
