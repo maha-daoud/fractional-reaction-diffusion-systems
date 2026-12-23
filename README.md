@@ -160,15 +160,15 @@ The solver stores the mesh, nodal approximations, output times and discrete infi
 
 **G. Acosta, F. M. Bersetche and J. P. Borthagaray.**  
 [A short FE implementation for a 2D homogeneous Dirichlet problem of a fractional Laplacian](https://doi.org/10.1016/j.camwa.2017.05.026).  
-*Computers & Mathematics with Applications*, 74(4), 784–816, 2017.
+*Computers & Mathematics with Applications*, 74(4), 784-816, 2017.
 
 **B. Dyda.**  
 [Fractional calculus for power functions and eigenvalues of the fractional Laplacian](https://doi.org/10.2478/s13540-012-0038-8).  
-*Fractional Calculus and Applied Analysis*, 15(4), 536–555, 2012.
+*Fractional Calculus and Applied Analysis*, 15(4), 536-555, 2012.
 
 **M. Daoud and E.-H. Laamri.**  
 [Fractional Laplacians: A Short Survey](https://doi.org/10.3934/dcdss.2021027).  
-*Discrete and Continuous Dynamical Systems – S*, 15(1), 95–116, 2022.
+*Discrete and Continuous Dynamical Systems - S*, 15(1), 95-116, 2022.
 
 ## Author
 
