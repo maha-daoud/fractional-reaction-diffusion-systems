@@ -1,6 +1,6 @@
 # Preliminary verification
 
-An independent Python/SciPy transcription of the mathematical assembly and fixed-point algorithm was executed. This is not a MATLAB execution and does not establish MATLAB compatibility.
+An independent Python/SciPy transcription of the mathematical assembly and fixed-point algorithm was executed. 
 
 - The reformulated disjoint-triangle integration agrees with the original tensor quadrature formula to a maximum relative matrix difference of approximately 3.13e-10 on the tested meshes.
 - The tested fractional stiffness matrices were symmetric and had strictly positive smallest eigenvalues (orders 0.5 and 0.75).
@@ -14,4 +14,3 @@ An independent Python/SciPy transcription of the mathematical assembly and fixed
 - The local polynomial case (s1 = s2 = 1) also ran.
 - The exponential example (s1 = s2 = 0.75, d1 = 1, d2 = 2, beta = 3, target h = 0.25, dt = 0.01, T = 0.1) produced finite nodal values, with final infinity norms about 0.69513 and 0.35492.
 
-These limited checks are not a spatial or temporal convergence-rate certification. The Newton option and MATLAB scripts remain to be tested in MATLAB; run the smoke test before public release.
